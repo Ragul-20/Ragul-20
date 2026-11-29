@@ -1,71 +1,160 @@
-<div align="center">
+&#x20;\<div align="center">
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&weight=700&size=26&pause=1200&color=6C63FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Ragul+%F0%9F%91%8B;AI+%26+Data+Science+Student;Python+Developer;Data+Analyst;Machine+Learning+Explorer;Always+Learning!)
-##  AI & Data Science Student
+# 👋 Hey, I'm Ragul!
 
-![](https://img.shields.io/badge/AI%20%26%20Data%20Science-7F77DD?style=flat-square&logoColor=white)
-![](https://img.shields.io/badge/Python%20Developer-5DCAA5?style=flat-square&logoColor=white)
-![](https://img.shields.io/badge/Data%20Analyst-EF9F27?style=flat-square&logoColor=white)
-![](https://img.shields.io/badge/Web%20Developer-378ADD?style=flat-square&logoColor=white)
+### AI & Data Science Student | Web Developer | ML Enthusiast
 
-</div>
- 
-## 🙋‍♂️ About Me
-<p align="left">
-🌱 Exploring Machine Learning and advanced Python libraries<br>
-💡 Passionate about transforming data into meaningful insights<br>
-🚀 Building intelligent applications that integrate AI with modern web technologies
-</p>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F77DD&center=true&vCenter=true&width=600&lines=Building+Intelligent+Solutions;Exploring+Machine+Learning;Turning+Data+Into+Insights;Learning+%7C+Building+%7C+Growing](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=7F77DD\&center=true\&vCenter=true\&width=600\&lines=Building+Intelligent+Solutions;Exploring+Machine+Learning;Turning+Data+Into+Insights;Learning+%7C+Building+%7C+Growing)" alt="Typing SVG" />
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Artificial%20Intelligence-7F77DD?style=for-the-badge](https://img.shields.io/badge/Focus-Artificial%20Intelligence-7F77DD?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Field-Data%20Science-3776AB?style=for-the-badge](https://img.shields.io/badge/Field-Data%20Science-3776AB?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Passion-Machine%20Learning-00C7B7?style=for-the-badge](https://img.shields.io/badge/Passion-Machine%20Learning-00C7B7?style=for-the-badge)" />
+\</p>
+
+\<a href="[https://github.com/Ragul-20](https://github.com/Ragul-20)">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Ragul-20&label=Profile%20Views&color=7F77DD&style=flat-square](https://komarev.com/ghpvc/?username=Ragul-20\&label=Profile%20Views\&color=7F77DD\&style=flat-square)" />
+\</a>
+
+\</div>
+
 ---
- 
-## 🛠️ Skills & Technologies
- 
-### 🧠 Data Science
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
- 
+
+## 🚀 About Me
+
+I'm an **Artificial Intelligence and Data Science student** passionate about building intelligent applications and solving real-world problems through technology.
+
+- 🔭 Currently exploring Machine Learning and Full Stack Development.
+- 🌱 Learning advanced Python libraries, Deep Learning and AI.
+- 🧠 Interested in Data Analytics, AI Engineering and intelligent systems.
+- 💻 Building practical projects using Python and modern web technologies.
+- 🎯 Goal: Become an AI/ML Engineer and contribute to impactful technology.
+- ⚡ Believe in learning by building and improving every day.
+
+---
+
+## 🛠️ Tech Stack
+
+### 🧠 AI & Data Science
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,numpy,pytorch,tensorflow](https://skillicons.dev/icons?i=python,numpy,pytorch,tensorflow)" />
+\</p>
+
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)" />
+
 ### 🌐 Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
- 
-### ⚙️ Programming Languages
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
- 
-### 🧰 Tools
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
- 
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,flask](https://skillicons.dev/icons?i=html,css,js,react,tailwind,flask)" />
+\</p>
+
+### 💻 Programming Languages
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python](https://skillicons.dev/icons?i=c,cpp,java,python)" />
+\</p>
+
+### 🗄️ Database & Backend
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,spring,nodejs,express](https://skillicons.dev/icons?i=mysql,spring,nodejs,express)" />
+\</p>
+
+### ⚙️ Tools & Platforms
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,idea,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,idea,docker)" />
+\</p>
+
 ---
- 
-## 📊 GitHub Stats
- 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Ragul-20&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ragul-20&layout=compact&theme=tokyonight&hide_border=true" height="165" /> 
-</div>
+
+## 💼 Featured Projects
+
+| Project            | Description                                   | Technologies                     |
+| ------------------ | --------------------------------------------- | -------------------------------- |
+| 🚀 Spark Desk      | Hostel complaint management platform          | Flask, Python, PostgreSQL        |
+| 📦 StockAlert      | Inventory monitoring and reorder alert system | Java, Spring Boot, MySQL         |
+| 🌐 Portfolio       | Personal developer portfolio                  | HTML, CSS, JavaScript            |
+| ⚡ MERN Development | Full-stack web development practice           | MongoDB, Express, React, Node.js |
+
+Explore more projects in my repositories!
+
 ---
- 
-## 🤝 Connect with Me
- 
-<div align="center">
-      <a href="https://www.linkedin.com/in/ragul-s-776816381/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:raguls124578@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
- 
-<div align="center">
- <br>
-⭐ **"Every expert was once a beginner. Keep learning, keep building!"** ⭐
- 
-*Thanks for visiting my profile! Feel free to explore my repositories.* 😊
- 
-</div>
- 
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Ragul-20&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Ragul-20\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ragul-20&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ragul-20\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img width="90%" src="[https://streak-stats.demolab.com?user=Ragul-20&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ragul-20\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🏆 Coding Achievements
+
+\<div align="center">
+
+\<a href="[https://leetcode.com/](https://leetcode.com/)">
+\<img src="[https://img.shields.io/badge/LeetCode-150%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-150%2B%20Problems-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
+\</a>
+
+\<img src="[https://img.shields.io/badge/100%2B-Days%20Active-00C853?style=for-the-badge](https://img.shields.io/badge/100%2B-Days%20Active-00C853?style=for-the-badge)" />
+
+\<img src="[https://img.shields.io/badge/Focus-Problem%20Solving-7F77DD?style=for-the-badge](https://img.shields.io/badge/Focus-Problem%20Solving-7F77DD?style=for-the-badge)" />
+
+\</div>
+
+---
+
+## 🐍 Contribution Graph
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" width="100%" />
+
+\</div>
+
+---
+
+## 🤝 Let's Connect
+
+\<div align="center">
+
+\<a href="[https://www.linkedin.com/in/ragul-s-776816381/](https://www.linkedin.com/in/ragul-s-776816381/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+
+\<a href="mailto\:raguls124578\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<a href="[https://github.com/Ragul-20](https://github.com/Ragul-20)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<a href="[https://ragul-20.github.io/](https://ragul-20.github.io/)">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit-7F77DD?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-7F77DD?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+\</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💡 "Dream. Learn. Build. Repeat."
+
+**Thanks for visiting my GitHub profile!**
+
+⭐ If you find something interesting, feel free to explore my repositories.
+
+\</div>
