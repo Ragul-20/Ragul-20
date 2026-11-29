@@ -1,7 +1,7 @@
 <div align="center">
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&weight=700&size=26&pause=1200&color=6C63FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Ragul+%F0%9F%91%8B;AI+%26+Data+Science+Student;Python+Developer;Data+Analyst;Machine+Learning+Explorer;Always+Learning!)
-## Data Science Student
+##  AI & Data Science Student
 
 ![](https://img.shields.io/badge/AI%20%26%20Data%20Science-7F77DD?style=flat-square&logoColor=white)
 ![](https://img.shields.io/badge/Python%20Developer-5DCAA5?style=flat-square&logoColor=white)
@@ -20,7 +20,7 @@
  
 ## 🛠️ Skills & Technologies
  
-### 🧠 AI & Data Science
+### 🧠 Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
