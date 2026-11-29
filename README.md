@@ -1,7 +1,7 @@
 <div align="center">
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Times+New+Roman&weight=700&size=26&pause=1200&color=6C63FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Ragul+%F0%9F%91%8B;AI+%26+Data+Science+Student;Python+Developer;Data+Analyst;Machine+Learning+Explorer;Always+Learning!)
-### 🤖 Artificial Intelligence & Data Science Student
+## Data Science Student
 
 ![](https://img.shields.io/badge/AI%20%26%20Data%20Science-7F77DD?style=flat-square&logoColor=white)
 ![](https://img.shields.io/badge/Python%20Developer-5DCAA5?style=flat-square&logoColor=white)
